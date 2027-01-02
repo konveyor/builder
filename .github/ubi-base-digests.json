@@ -1,77 +1,11 @@
 {
   "8": {
-    "applied": "sha256:b3e51e125e462d1a989d314f9011a7eb7a2269d7c0018fad354762963d22a4bd",
-    "pending": {
-      "digest": "sha256:4d3ec8c2caa9f3ae0fb31926c6d8791158ffb2ff80adb953ab558d6e1405bf0d",
-      "dispatched_at": "2026-12-26T05:07:29Z",
-      "targets": [
-        "hostfips-v1.27.5",
-        "openssl-fips-v1.26.11",
-        "v1.26.12",
-        "v1.27.5"
-      ],
-      "latest": [
-        {
-          "alias": "hostfips-latest",
-          "was": "sha256:13d951b26c91ff5ca87d231c40158f6d53f2be27789553f6c13d7627159e6dff",
-          "of": "hostfips-v1.27.5"
-        },
-        {
-          "alias": "openssl-fips-latest",
-          "was": "sha256:db09dbf5051903fdf7ae5ae820a9ca9a2d599f2d7b2af3bf2a6961e454080268",
-          "of": "openssl-fips-v1.26.11"
-        }
-      ]
-    }
+    "applied": "sha256:4d3ec8c2caa9f3ae0fb31926c6d8791158ffb2ff80adb953ab558d6e1405bf0d"
   },
   "9": {
-    "applied": "sha256:35c93b76060e80aa3c44d2581b35e8d8bc1273e49af5fcb26de3ddf0c8d2c61c",
-    "pending": {
-      "digest": "sha256:2d21cd0f4df65ece0483d3c4469887d09070077ebef20efb9f3da67016718096",
-      "dispatched_at": "2026-12-26T05:07:29Z",
-      "targets": [
-        "ubi9-hostfips-v1.27.5",
-        "ubi9-openssl-fips-v1.26.11",
-        "ubi9-v1.26.12",
-        "ubi9-v1.27.5"
-      ],
-      "latest": [
-        {
-          "alias": "ubi9-hostfips-latest",
-          "was": "sha256:55e9151f1117d338d0c592b6a5bfbc0ed056cbda2dba4abdcab66e8d4645fae9",
-          "of": "ubi9-hostfips-v1.27.5"
-        },
-        {
-          "alias": "ubi9-openssl-fips-latest",
-          "was": "sha256:65038200ead01aaa9e3df2798f6c816b4a1238f34916944a79bb09c730f9921f",
-          "of": "ubi9-openssl-fips-v1.26.11"
-        }
-      ]
-    }
+    "applied": "sha256:2d21cd0f4df65ece0483d3c4469887d09070077ebef20efb9f3da67016718096"
   },
   "10": {
-    "applied": "sha256:9eb2c13b59afb3323196fce465fdb9a5c36234f6de3cf3c687798f16fe995184",
-    "pending": {
-      "digest": "sha256:ed981255cbea5a1bab30f599846805f28e16c15eb56a8c3d780978cf2fa0c552",
-      "dispatched_at": "2026-12-26T05:07:29Z",
-      "targets": [
-        "ubi10-hostfips-v1.27.5",
-        "ubi10-openssl-fips-v1.26.11",
-        "ubi10-v1.26.12",
-        "ubi10-v1.27.5"
-      ],
-      "latest": [
-        {
-          "alias": "ubi10-hostfips-latest",
-          "was": "sha256:383465c4b0af9c41503612764c1e3f23698356852e0bc6b944982828924dd135",
-          "of": "ubi10-hostfips-v1.27.5"
-        },
-        {
-          "alias": "ubi10-openssl-fips-latest",
-          "was": "sha256:7876cf67e9b5a56c1e9dd6180213bf7db9bc2d2e3363baa2cd10934a7b562e07",
-          "of": "ubi10-openssl-fips-v1.26.11"
-        }
-      ]
-    }
+    "applied": "sha256:ed981255cbea5a1bab30f599846805f28e16c15eb56a8c3d780978cf2fa0c552"
   }
 }
